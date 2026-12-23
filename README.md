@@ -4,7 +4,7 @@ On-device scam warnings with reasons. The app has no internet permission.
 
 ## Build and run in VS Code
 
-Install **JDK 17** and the Android SDK components **Android 14 / API 34**, **Android SDK Build-Tools 34.0.0**, and **Android SDK Platform-Tools**. Set `ANDROID_HOME` to your SDK directory (and add its `platform-tools` directory to `PATH` for `adb`). The app supports Android 8.0 / API 26 and newer. The Gradle 8.7 wrapper is included; no separate Gradle installation is needed.
+Install **JDK 17** and set `JAVA_HOME` to its install directory. Install the Android SDK components **Android 14 / API 34**, **Android SDK Build-Tools 34.0.0**, and **Android SDK Platform-Tools**. Set `ANDROID_HOME` to your SDK directory (and add its `platform-tools` directory to `PATH` for `adb`). The app supports Android 8.0 / API 26 and newer. The Gradle 8.7 wrapper is included; no separate Gradle installation is needed.
 
 Open this repository folder in VS Code, open a terminal, connect an Android device with USB debugging enabled, then run:
 
